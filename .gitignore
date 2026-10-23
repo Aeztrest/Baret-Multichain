@@ -1,0 +1,13 @@
+# Zincir repoları kendi GitHub repolarında duruyor; burada sadece link veriliyor
+BLACKTHORN/
+Baret-GOAT/
+Baret-Metropolis/
+Baret-Midnight/
+Baret-Stellar/
+CasperBaret/
+
+# Geçici dosyalar
+__pycache__/
+*.pyc
+~$*
+.env*

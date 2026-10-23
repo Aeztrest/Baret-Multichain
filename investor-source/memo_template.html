@@ -1,0 +1,307 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Baret Investment Memo</title>
+<link rel="stylesheet" href="base.css">
+<style>
+@page{size:A4;margin:15mm 16mm 15mm}
+body{font-size:9.4pt;line-height:1.47}
+.cover{height:265mm;display:flex;flex-direction:column;page-break-after:always}
+.cover .brandmark{font-size:26pt}.cover .brandmark i{width:24px;height:24px;border-radius:5px}
+.cover h1{font-size:28pt;line-height:1.12;letter-spacing:-.03em;margin-top:30mm;max-width:160mm}
+.cover .sub{font-size:13pt;color:var(--ink2);margin-top:6mm;max-width:150mm}
+.cover .ask{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:5mm;border-top:2px solid var(--ink);padding-top:6mm}
+.cover .ask b{display:block;font-size:17pt;letter-spacing:-.02em}
+.cover .ask span{color:var(--muted);font-size:8.5pt}
+.cover .who{margin-top:8mm;color:var(--muted);font-size:9pt}
+h2{font-size:15pt;letter-spacing:-.02em;margin:0 0 3mm;padding-top:2mm;break-after:avoid}
+h2 small{display:block;font-size:8.5pt;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-ink);font-weight:700;margin-bottom:1mm}
+h3{font-size:10.8pt;margin:5mm 0 1.5mm;break-after:avoid}
+section{page-break-before:always}
+section.cont{page-break-before:auto;margin-top:8mm}
+p{margin:1.6mm 0}
+ul,ol{padding-left:5mm} li{margin:1mm 0}
+table{font-size:8.7pt;margin:2.5mm 0;break-inside:auto} tr{break-inside:avoid} td,th{padding:4.5px 6px}
+.box{background:var(--soft);border-radius:7px;padding:3.5mm 4.5mm;margin:3mm 0;break-inside:avoid}
+.box.brand{background:#fdf4e1}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin:3mm 0}
+.kpis div{border-left:3px solid var(--brand);padding-left:3mm}
+.kpis b{display:block;font-size:15pt;letter-spacing:-.02em;line-height:1.15}
+.kpis span{font-size:8.2pt;color:var(--ink2);display:block}
+.src{font-size:7.8pt;color:var(--muted)}
+.fb{display:grid;grid-template-columns:38mm 1fr 30mm;align-items:center;gap:3mm;margin:1.6mm 0}
+.fbar{background:var(--soft);height:9px;border-radius:5px;overflow:hidden}.fbar i{display:block;height:100%;background:var(--brand)}
+.fv{font-size:8.6pt;color:var(--ink2);text-align:right}
+.tl{break-inside:avoid;display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin:3mm 0}
+.tl div{border-top:3px solid var(--brand);padding-top:2mm}
+.tl b{display:block;font-size:10pt}.tl em{font-style:normal;color:var(--muted);font-size:8pt;display:block;margin-bottom:1mm}
+.tl ul{font-size:8.6pt;padding-left:4mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.note{font-size:8.2pt;color:var(--muted);font-style:italic}
+</style></head><body>
+
+<div class="cover">
+  <div class="brandmark"><i></i>Baret</div>
+  <h1>The check before the signature — for people's wallets and for AI agents that pay.</h1>
+  <div class="sub">Investment memo · pre-seed · October 2026<br>Market, product, business model, financial plan and milestones.</div>
+  <div class="ask">
+    <div><b>$750k</b><span>pre-seed raise</span></div>
+    <div><b>Post-money SAFE</b><span>$8M cap proposed (9.4%)</span></div>
+    <div><b>18–20 months</b><span>runway with zero revenue</span></div>
+    <div><b>~$330k ARR</b><span>base-case target at month 18</span></div>
+  </div>
+  <div class="who">Ezgin · Founder · github.com/Aeztrest · ezgincapkan64@gmail.com · usebaret.com<br>All market figures are sourced at the end. All Baret figures can be checked on chain or in public repositories; see the separate Technical Proof Brief.</div>
+</div>
+
+<section style="page-break-before:auto">
+<h2><small>1 · Executive summary</small>One open decision layer in front of every signature</h2>
+<p><b>What Baret is.</b> Before a wallet, a dapp or an AI agent signs a transaction, it asks Baret. Baret simulates the transaction against live chain state, runs it through risk detectors, applies <b>the signer's own policy</b> and answers <b>Safe</b>, <b>Caution</b> or <b>Blocked</b> with the reasons. If a check cannot finish, the answer is Blocked. For AI agents, Baret adds on-chain spending limits, so an over-limit payment fails even if every off-chain check is bypassed.</p>
+<p><b>Why now.</b> Two shifts meet. People keep losing money by signing what they cannot read ($3.41B stolen in 2025, $713M from individuals). And software now signs on its own: x402 agent payments passed 100 million transactions in their first year, Coinbase launched wallets for agents in February 2026, and Circle's payments chain Arc went live on 2026-09-16. The question "should this signature happen?" is moving from a human at a confirm screen to a machine with a budget.</p>
+<p><b>What is proven.</b> Baret has been built and tested in six ecosystems (Stellar, Monad, Casper, GOAT, Solana, Midnight) with the same decision model. On <b>Stellar mainnet</b> an agent paid a merchant twice under an on-chain limit without the owner signing; over-cap and paused payments were refused by the contract. On Monad the full product runs publicly (API, passkey wallet, extension, agent vaults, SDKs on npm, MCP), and an outside team integrated it from the README alone.</p>
+<p><b>What the raise does.</b> $750k turns six proofs into one product: a single multichain core, audited contracts on EVM mainnet (Monad, Arc, Base) and Stellar, metered paid checks, and the first paying integrations. It funds a team of four plus a part-time security researcher for 18–20 months even if revenue is zero.</p>
+<div class="kpis">
+  <div><b>6</b><span>ecosystems, one decision model</span></div>
+  <div><b>2</b><span>mainnet agent payments under an on-chain limit</span></div>
+  <div><b>$683k</b><span>planned spend, months 1–18</span></div>
+  <div><b>{{ARR18}}</b><span>base-case ARR at month 18 ({{CARR18}} conservative)</span></div>
+</div>
+</section>
+
+<section class="cont">
+<h2><small>2 · Problem</small>Signing is blind, and agents now sign too</h2>
+<div class="two">
+<div>
+<h3>People</h3>
+<p>A wallet's confirm screen shows an address and a hex blob. Attackers exploit exactly that gap: approvals that grant unlimited spending, off-chain permits that move tokens later, look-alike addresses, contracts that hand over ownership.</p>
+<ul>
+<li><b>$3.41B</b> stolen in crypto in 2025; <b>$713M</b> from individuals across <b>158,000</b> personal-wallet compromises (Chainalysis).</li>
+<li>Wallet drainers took <b>$83.85M</b> from <b>106,106</b> victims in 2025. The largest single case, <b>$6.5M</b>, was one signed Permit (ScamSniffer).</li>
+<li>Drainer losses fell 83% from 2024 as wallets adopted pre-sign scanning — evidence that the check before the signature works.</li>
+</ul>
+</div>
+<div>
+<h3>Agents</h3>
+<p>An AI agent with a key can pay, approve and swap without a human. Prompt injection, a malicious API response or a bug can drain whatever the key controls.</p>
+<ul>
+<li>x402 agent payments: about <b>165M transactions</b> and <b>69,000 active agents</b> by late April 2026 (Coinbase), with <b>100M+</b> on Base alone (Chainalysis).</li>
+<li>Much of that activity is tests and self-dealing; Visa estimates real volume near $19M. The market is early — and still has no neutral layer that checks what an agent signs.</li>
+<li>Agent wallet products ship spending caps, but caps are not a verdict: a capped agent can still sign a malicious approval within its cap.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section>
+<h2><small>3 · Product</small>How a check works</h2>
+<table>
+<tr><th style="width:18%">Step</th><th>What happens</th><th style="width:28%">Why it matters</th></tr>
+<tr><td><b>Simulate</b></td><td>Trace the call against live state: every balance change, allowance and contract touched, for every account.</td><td>Shows what will happen, not what the dapp claims</td></tr>
+<tr><td><b>Detect</b></td><td>10 detectors: unlimited and collection-wide approvals, permits, unknown/risky contracts, delegatecall, ownership handover, loss against balance, x402 payment shape, on-chain reputation, look-alike addresses, identity credentials, wallet labels.</td><td>Covers the patterns behind most drainer losses</td></tr>
+<tr><td><b>Decide</b></td><td>The signer's policy — 25 rules from Strict / Balanced / Permissive templates — produces one verdict. A detector that cannot answer counts as failed.</td><td>The signer, not the vendor, decides what blocks; fail-closed</td></tr>
+<tr><td><b>Explain</b></td><td>An LLM writes the verdict in plain words or reviews an agent payment and may only veto.</td><td>Readable, but deterministic: the model never decides</td></tr>
+<tr><td><b>Enforce</b></td><td>Agents pay through an on-chain vault (custodial) or a smart-wallet policy (non-custodial) with per-merchant caps per payment, hour and day, pause and revoke.</td><td>A bypassed off-chain check still cannot overspend</td></tr>
+</table>
+<p><b>Surfaces:</b> REST API (keyless today), TypeScript SDK (<span class="mono">@baret/guard</span>), agent kit (<span class="mono">@baret/agent-kit</span>), MCP server for agent frameworks, browser extension, passkey web wallet, MetaMask Agent Wallet plugin. MIT-licensed SDKs.</p>
+</section>
+
+<section class="cont">
+<h2><small>4 · Proof and traction</small>Built six times; checkable today</h2>
+<table>
+<tr><th style="width:15%">Ecosystem</th><th>What is built</th><th style="width:16%">Status</th></tr>
+<tr><td><b>Stellar</b></td><td>Non-custodial smart-wallet spend policy. Two real agent payments on mainnet (2026-10-07, 2026-10-11); over-cap and paused payments refused on chain; npm package with a CLI.</td><td><span class="tag main">Mainnet</span></td></tr>
+<tr><td><b>Monad</b></td><td>Full product: public API, passkey wallet, extension, demo dapps, agent vaults, reputation registry fed by a Chainlink CRE workflow from ScamSniffer data, Cleanverse identity, Nansen labels, MCP, SDKs.</td><td><span class="tag">Testnet · live</span></td></tr>
+<tr><td><b>Casper</b></td><td>Agent vault and x402 payments with a CEP-18 token.</td><td><span class="tag">Testnet · live</span></td></tr>
+<tr><td><b>GOAT</b></td><td>Configurable EVM build; live API with full call tracing; chain is a config value.</td><td><span class="tag">Testnet · live API</span></td></tr>
+<tr><td><b>Solana</b></td><td>First version: Swig sub-keys, x402 settlement through PayAI.</td><td><span class="tag">Devnet</span></td></tr>
+<tr><td><b>Midnight</b></td><td>Disclosure detector for a privacy chain.</td><td><span class="tag">Prototype</span></td></tr>
+</table>
+<div class="box"><b>Outside integrator.</b> On 2026-10-13 the developer of Venue, an order book for verified assets on Monad, wired <span class="mono">@baret/guard</span> into its signing path from the npm README alone, found a threshold bug that Baret fixed the same day, and confirmed the transaction was then blocked. <i>"We integrated Baret into Venue's transaction-signing flow in one session."</i></div>
+<p><b>Honest status.</b> No EVM mainnet deployment yet, no audit, no paying customer, usage not yet metered. npm download counts are dominated by mirrors on publish days and are not presented as users. The first use of funds addresses exactly these gaps.</p>
+</section>
+
+<section>
+<h2><small>5 · Market research</small>Three markets meet at the signature</h2>
+<p>Baret sells into three overlapping markets. Each is sized below with sources; ranges are wide because definitions differ, and we say so.</p>
+
+<h3>5.1 Wallet and transaction security — proven demand, consolidating</h3>
+<table>
+<tr><th>Company</th><th>What it does</th><th>Signal</th></tr>
+<tr><td><b>Blockaid</b></td><td>Transaction scanning embedded in wallets and dapps (MetaMask, Coinbase Wallet, OpenSea, Rainbow, Zerion, Uniswap, OKX)</td><td>$50M Series B (Feb 2025, Ribbit Capital, GV); $83M raised in total. Expanding to banks, fintech, hedge funds</td></tr>
+<tr><td><b>Hypernative</b></td><td>Threat prevention for protocols; adding wallet-level transaction protection</td><td>$40M Series B (Jun 2025); 200+ customers, 60+ networks (company-reported)</td></tr>
+<tr><td><b>Blowfish</b></td><td>Transaction simulation and scam detection</td><td>Acquired by Phantom (Nov 2024): 2.8M scams prevented, 1.3B transactions scanned</td></tr>
+<tr><td><b>Wallet Guard</b></td><td>Security extension and engine</td><td>Acquired by Consensys to strengthen MetaMask</td></tr>
+<tr><td><b>Pocket Universe</b></td><td>Anti-fraud browser extension, EVM and Solana</td><td>Acquired by Kerberus (Aug 2025, reported seven figures), ~200,000 users</td></tr>
+</table>
+<p><b>Read-across.</b> Wallets pay for pre-sign security, the leader raised $83M on it, and three acquisitions in 2024–2025 show the exit path: large wallets buy this capability rather than build it. Coinbase Wallet reported that Blockaid scanning saved users over $75M in five months. The incumbents are wallet-embedded and vendor-ruled; none is positioned as an open, signer-ruled layer for agents.</p>
+
+<h3>5.2 Agent payments — early, fast, under-protected</h3>
+<ul>
+<li><b>x402:</b> ~165M transactions, 69,000 active agents, ~$50M cumulative volume by late April 2026 (Coinbase); 200M+ by July by some trackers. Visa's estimate of real (non-wash) volume: ~$19M. Coinbase and Cloudflare founded the x402 Foundation (Sept 2025), later under the Linux Foundation with Visa, Mastercard, Stripe and Google reported as members.</li>
+<li><b>Agent wallets:</b> Coinbase Agentic Wallets (Feb 2026) ship session caps, per-transaction limits and KYT screening — validation that agents need guardrails, and a natural partner surface for a pre-sign verdict.</li>
+<li><b>Venture activity:</b> Dealroom counts 112 agent-payment startups that raised $115M in 14 rounds in 2026 to 19 October (vs $81M in 2025). Natural raised a $30M Series A (Jul 2026); Nava raised an $8.3M seed (Apr 2026, Polychain, Archetype) for the trust layer of autonomous financial agents.</li>
+<li><b>Long-run demand:</b> McKinsey projects up to $1T of US B2C retail orchestrated by agents by 2030 ($3–5T globally); Morgan Stanley's stricter definition gives $190–385B of US agentic GMV by 2030. Only a share will settle on crypto rails, but every agent that holds a key needs a check before it signs.</li>
+</ul>
+
+<h3>5.3 Stablecoins and payment chains — the rails agents pay on</h3>
+<ul>
+<li>Stablecoin supply: about <b>$301B</b> (DefiLlama, 21 Oct 2026); USDT $182.8B, USDC $72.1B.</li>
+<li>USDC on-chain volume: <b>$14.8T</b> in Q2 2026 across chains (Circle).</li>
+<li><b>Arc</b> (Circle) mainnet on 2026-09-16 with USDC as gas; 1,200+ projects built during testnet, institutional validators including BlackRock, DTCC, Visa, Mastercard. Baret's EVM engine targets Arc directly; chain id 5042 verified by RPC.</li>
+</ul>
+
+<h3>5.4 Market size</h3>
+<div class="two">
+<div>
+<p><b>Top-down (category reports).</b> "Blockchain security" is estimated at $3–4B in 2024 growing to $13.7B (360iResearch) to $63B (Global Industry Analysts) by 2030. These reports use broad definitions (custody, audits, monitoring) and disagree by 5x; we cite them only as context.</p>
+</div>
+<div>
+<p><b>Bottom-up (what Baret can sell in 3–4 years).</b> Our own assumptions, stated so they can be challenged:</p>
+<table>
+<tr><th>Segment</th><th>Assumption</th><th>Annual</th></tr>
+<tr><td>Wallets & dapps (API plans)</td><td>2,000 teams × $3k/yr</td><td>$6M</td></tr>
+<tr><td>Agent checks (x402)</td><td>1B checks/yr × $0.005</td><td>$5M</td></tr>
+<tr><td>Enterprise & compliance</td><td>100 issuers, PSPs, institutional wallets × $50k/yr</td><td>$5M</td></tr>
+<tr><td colspan="2"><b>Serviceable market, near term</b></td><td><b>~$16M</b></td></tr>
+</table>
+</div>
+</div>
+<p>The near-term number is deliberately small. The investment case is that the agent segment scales with the number of agent transactions, not with crypto prices, and that an open verdict layer becomes infrastructure — or an acquisition target for a wallet or payments company, as Blowfish, Wallet Guard and Pocket Universe did.</p>
+</section>
+
+<section class="cont">
+<h2><small>6 · Competition</small>Where Baret fits</h2>
+<table>
+<tr><th>Category</th><th>Examples</th><th>Who decides what is bad</th><th>Gap Baret fills</th></tr>
+<tr><td><b>Wallet-embedded scanning</b></td><td>Blockaid</td><td>The vendor</td><td>Open to any signer; signer-owned policy; agents as first-class</td></tr>
+<tr><td><b>Wallet with own simulation</b></td><td>Rabby, Phantom (Blowfish)</td><td>The wallet</td><td>Works across wallets and chains</td></tr>
+<tr><td><b>Protocol monitoring</b></td><td>Hypernative</td><td>The vendor, for protocols</td><td>Per-signature verdict for users and agents</td></tr>
+<tr><td><b>Simulation APIs</b></td><td>Node and dev-tool providers</td><td>Nobody: effects only</td><td>A verdict with reasons, fail-closed</td></tr>
+<tr><td><b>Agent wallet guardrails</b></td><td>Coinbase Agentic Wallets, session keys</td><td>The owner, within one provider</td><td>Content-aware verdict before the cap; non-custodial on-chain policy; any provider</td></tr>
+<tr><td><b>Agent trust layers</b></td><td>Nava (seed, 2026)</td><td>The vendor</td><td>Chain-native enforcement, open SDK, proven on mainnet</td></tr>
+</table>
+<h3>Why Baret can win</h3>
+<ol>
+<li><b>Open and neutral.</b> A wallet maker does not want its competitor's scanner; an agent framework does not want to lock into one wallet provider. Baret is a layer anyone can call, with MIT SDKs and an MCP server.</li>
+<li><b>Signer-owned policy.</b> Enterprises and agent owners need their own rules (limits, allow-lists, identity requirements). Vendor scanners decide for them.</li>
+<li><b>Verdict plus enforcement.</b> Scanners warn; caps limit. Baret does both: a verdict before signing and a contract that refuses over-limit payments.</li>
+<li><b>New chains first.</b> Incumbents cover large EVM chains and Solana. Baret already runs on Stellar mainnet and four testnets, and targets Arc, where payment agents will live, from day one.</li>
+<li><b>Capital efficiency.</b> Six working builds in five months, designed and mostly written by one founder; the plan below reaches EVM and Stellar mainnet with four people.</li>
+</ol>
+<p class="note">Competitor descriptions are general and based on public announcements; we have not measured their products.</p>
+</section>
+
+<section class="cont">
+<h2><small>7 · Business model</small>Three ways to pay, one engine</h2>
+<table>
+<tr><th>Line</th><th>Buyer</th><th>Pricing (planned)</th><th>Already built</th></tr>
+<tr><td><b>Pay per check</b></td><td>AI agents, agent platforms</td><td>$0.005 per verdict, paid over x402; no account needed</td><td>x402 payment gate in the Stellar build (off in production)</td></tr>
+<tr><td><b>API plans</b></td><td>Wallets, dapps, extensions</td><td>Free: 10k checks/mo · Builder $99 · Growth $499 · Scale $1,500+ with SLA</td><td>Public API, SDK, MCP</td></tr>
+<tr><td><b>Enterprise & compliance</b></td><td>Stablecoin issuers, PSPs, institutional wallets</td><td>$25–100k/yr: custom policy, identity checks, reporting, on-prem option</td><td>Cleanverse identity detector; compliant payment vault</td></tr>
+<tr><td><b>On-chain limits</b></td><td>Agent owners</td><td>Free — drives paid checks</td><td>PaymentGuard, MerchantSpendPolicy</td></tr>
+</table>
+<h3>Unit economics of one check (assumptions)</h3>
+<table>
+<tr><th>Item</th><th>Per check</th><th>Note</th></tr>
+<tr><td>Trace-capable RPC and chain data</td><td>~$0.0005</td><td>Paid RPC plan amortised; caching cuts repeats</td></tr>
+<tr><td>Labels / identity data</td><td>~$0.0003</td><td>Only when the policy needs it; 24h cache</td></tr>
+<tr><td>LLM explanation</td><td>$0 – $0.001</td><td>Optional, cached 10 minutes; never on the critical path</td></tr>
+<tr><td><b>Variable cost</b></td><td><b>~$0.0008</b></td><td>vs $0.005 price → ~84% gross margin on paid checks</td></tr>
+</table>
+<p class="note">Costs are estimates from current provider plans and must be confirmed with paid-tier quotes before mainnet.</p>
+
+<h3>Go-to-market</h3>
+<ol>
+<li><b>Chains and their ecosystems (months 1–6).</b> Partner with Monad, Stellar, Arc and Casper ecosystems as the default pre-sign check for their wallets and agent kits; use ecosystem grants and hackathon networks already built.</li>
+<li><b>Agent frameworks (months 4–12).</b> Ship plugins for MCP clients and agent frameworks so a developer adds Baret in one line; pay-per-check needs no sales call.</li>
+<li><b>Wallets and dapps (months 6–18).</b> Smaller wallets and dapps that cannot build Blockaid-scale scanning; Venue is the template.</li>
+<li><b>Enterprise (months 12+).</b> Stablecoin issuers and payment companies that need signer-owned policy and identity checks for agent payments.</li>
+</ol>
+</section>
+
+<section>
+<h2><small>8 · Financial plan</small>Spend, revenue and runway (months 1–24)</h2>
+<p>Month 1 is the first month after the round closes (assumed January 2027). Costs are planned; revenue is a <b>base case built from stated assumptions</b>, not a forecast. The plan is funded so that it survives with <b>zero revenue</b>. The editable model (Excel) accompanies this memo.</p>
+{{COST_REV}}
+<h3>Hiring plan</h3>
+<table>
+<tr><th>Role</th><th>Starts</th><th>Monthly gross</th></tr>
+{{HIRE}}
+</table>
+<p class="note">Salaries assume a Türkiye-based remote team at senior market rates for crypto engineers, plus 15% payroll overhead. Global remote rates for senior blockchain engineers are higher; the plan relies on regional cost advantage.</p>
+
+<h3>Revenue assumptions (base case)</h3>
+<ul>
+<li><b>Paid checks</b> start in month 7 (after mainnet) at 100k/month, growing 30% a month to month 18, then 15%.</li>
+<li><b>API plans:</b> 2 new Builder customers a month from month 7, 1 new Growth customer a month from month 9, a Scale customer every 2 months from month 13. No churn modelled at this size; the conservative case covers it.</li>
+<li><b>Enterprise:</b> one paid pilot ($15k) in month 10; $40k/yr contracts starting in months 13, 16, 20 and 23.</li>
+<li><b>Conservative case:</b> all revenue at 40% of base and three months later.</li>
+</ul>
+<table>
+<tr><th>Month</th><th>Costs</th><th>Revenue</th><th>Paid checks</th><th>Plans B/G/S</th><th>Enterprise</th><th>Cash (base)</th></tr>
+{{MONTHLY}}
+</table>
+<div class="kpis">
+  <div><b>{{ARR12}}</b><span>ARR month 12 (cons. {{CARR12}})</span></div>
+  <div><b>{{ARR18}}</b><span>ARR month 18 (cons. {{CARR18}})</span></div>
+  <div><b>{{ARR24}}</b><span>ARR month 24 (cons. {{CARR24}})</span></div>
+  <div><b>Month 20</b><span>base case reaches monthly break-even</span></div>
+</div>
+<h3>Cash balance under three scenarios</h3>
+{{CASH}}
+<p>With zero revenue the round lasts about 20 months ({{ZERO18}} left at month 18). In the conservative case cash lasts to about month 23. The plan is to raise a seed round between months 15 and 18, on mainnet usage and the first enterprise contract.</p>
+</section>
+
+<section>
+<h2><small>9 · The raise</small>$750k pre-seed</h2>
+<div class="box brand">
+<p><b>Amount:</b> $750,000 · <b>Instrument:</b> post-money SAFE (standard for pre-seed; 93% of pre-seed rounds in Q2 2026 per Carta) · <b>Proposed cap:</b> $8M post-money → 9.4% to investors.</p>
+<p><b>Why this cap:</b> Carta's median post-money cap was about $10M for rounds under $1M (2025 data) and has risen since. $8M sits below the median to reflect a solo founder and pre-revenue status, and above it is justified only with a lead investor or a strategic. Acceptable range for negotiation: $6–10M.</p>
+<p><b>Why this amount:</b> months 1–18 cost {{TOT18}} with no revenue assumed; $750k adds ~10% contingency. Less than this cannot pay for audits and a team at the same time.</p>
+</div>
+<h3>Use of funds (months 1–18)</h3>
+{{FUNDS}}
+<table>
+<tr><th>Category</th><th>What it buys</th></tr>
+<tr><td><b>Team</b></td><td>Founder plus three hires (protocol/backend, SDK & integrations, DevRel/BD) and a part-time security researcher</td></tr>
+<tr><td><b>Security</b></td><td>Audit of the EVM vault and policy module ($45k), audit of the Soroban spend policy ($35k), re-audit ($15k), bug bounty ($20k). Market range for a DeFi-grade audit: $25–100k (Sherlock)</td></tr>
+<tr><td><b>Infrastructure & data</b></td><td>Trace-capable RPC on every target chain with a fallback provider, redundant servers, indexer, monitoring, label and identity data</td></tr>
+<tr><td><b>Go-to-market</b></td><td>Ecosystem events, integration bounties, mainnet launch</td></tr>
+<tr><td><b>Legal & company</b></td><td>Incorporation, IP assignment from all past contributors, terms and privacy, regulatory/token opinion, accounting</td></tr>
+</table>
+<h3>If the round is smaller</h3>
+<p><b>Lean plan, ~$400k:</b> founder plus one senior engineer for 18 months, one EVM audit, EVM mainnet only (Monad, Arc, Base); Stellar stays on its current mainnet contract; no BD hire. Reaches the same product milestones about two quarters later, with lower revenue.</p>
+</section>
+
+<section>
+<h2><small>10 · Milestones</small>What investors can hold us to</h2>
+<div class="tl">
+  <div><em>Months 1–3 · Q1 2027</em><b>One product</b><ul><li>Company formed; IP assigned</li><li>One repository, one brand, shared verdict schema</li><li>EVM adapter: Monad, Arc, Base on one engine</li><li>Usage metering and public status page</li></ul></div>
+  <div><em>Months 4–6 · Q2 2027</em><b>Mainnet</b><ul><li>Two audits complete</li><li>EVM mainnet: Monad, Arc, Base</li><li>Stellar policy moved into the core</li><li>x402 pay-per-check live</li><li>3 integrations signed</li></ul></div>
+  <div><em>Months 7–12 · H2 2027</em><b>First revenue</b><ul><li>10 integrations (wallets, dapps, agent frameworks)</li><li>~370k paid checks / month</li><li>First paid enterprise pilot</li><li>~$5k MRR</li></ul></div>
+  <div><em>Months 13–18 · H1 2028</em><b>Seed-ready</b><ul><li>~1.8M paid checks / month</li><li>2 enterprise contracts</li><li>~$27k MRR ({{ARR18}} ARR)</li><li>Seed round raised</li></ul></div>
+</div>
+<p class="note">Check and revenue figures are base-case targets from the model; the conservative case is about one quarter of these at month 18.</p>
+</section>
+
+<section class="cont">
+<h2><small>11 · Risks</small>What could go wrong, and what we do about it</h2>
+<table>
+<tr><th style="width:26%">Risk</th><th>Mitigation</th></tr>
+<tr><td><b>Agent payments stay small or speculative</b></td><td>Wallet/dapp plans and enterprise do not depend on agents; the same engine serves people. Plan survives zero revenue for ~20 months.</td></tr>
+<tr><td><b>Incumbents add agent features</b></td><td>Stay neutral and open (any wallet, any chain, signer-owned policy); partner with agent-wallet providers rather than compete on custody.</td></tr>
+<tr><td><b>A missed attack damages trust</b></td><td>Fail-closed design, audits before mainnet, bug bounty, public detector list and known limits.</td></tr>
+<tr><td><b>Single founder</b></td><td>First hire is a senior protocol engineer; documented architecture and decision logs already exist; key-person risk falls as the team grows.</td></tr>
+<tr><td><b>Data and RPC dependency</b></td><td>Two providers per chain; cached reads; a check that cannot get data blocks rather than passes.</td></tr>
+<tr><td><b>Regulation of payments and identity</b></td><td>Baret never holds user funds in the non-custodial model; legal opinion in month 5; identity checks through licensed partners.</td></tr>
+</table>
+</section>
+
+<section class="cont">
+<h2><small>12 · Team and ownership</small></h2>
+<p><b>Ezgin — founder.</b> Designed and built Baret's engine, detectors, smart contracts on each chain, API, SDKs and agent kit since May 2026, across six ecosystems. For the Monad build a frontend developer and a QA lead contributed under a hackathon arrangement; they hold no equity, and written IP assignments are part of the first legal step. Ezgin is the sole owner of Baret, its code and its brand.</p>
+</section>
+
+<section class="cont">
+<h2><small>Sources</small></h2>
+<p class="src">
+Chainalysis via The Block, "Crypto hacks hit $3.4 billion in 2025", 2025-12-18 · ScamSniffer, 2025 crypto phishing report ($83.85M, 106,106 victims) · Chainalysis, "Inside x402: 100M agentic payments on Base", 2026-06-03 · Coinbase x402 figures (late April 2026) as reported by presenc.ai and Startup Fortune; Visa real-volume estimate as reported by Startup Fortune · Decrypt, "Coinbase launches wallet for AI agents with built-in guardrails", Feb 2026; Coinbase CDP docs, Agentic Wallet CLI · Dealroom, "Most startups building payments for AI agents were founded in 2025 or 2026" (data to 2026-10-19) · TechCrunch, "Natural raises $30M", 2026-07-20 · Fortune, "Nava raises $8.3 million in seed funding", 2026-04-14 · McKinsey, "The agentic commerce opportunity" · Digital Commerce 360, "Morgan Stanley: AI agentic shoppers $385 billion", 2025-12-09 · DefiLlama Stablecoins, 2026-10-21; Stablecoin Beat tracker · Circle press release, "Circle launches Arc mainnet", 2026-09-16; CertiK, "Circle's Arc mainnet" · The Block, "Blockaid closes $50 million Series B", 2025-02-18 · The Block, "Coinbase Wallet says it helped users save over $75 million via Blockaid", 2024-03-13 · Business Wire / The Block, Hypernative $40M Series B, June 2025 · Phantom blog, "Phantom acquires Blowfish", 2024-11-19 · Crowdfund Insider, "Consensys announces acquisition of Wallet Guard" · The Block, "Kerberus acquires Pocket Universe", Aug 2025 · Global Industry Analysts and 360iResearch blockchain security market reports (via GII) · Carta, "SAFE valuation caps, Q2 2026"; Carta 2025 pre-seed data via secondary summaries · Sherlock, "Smart contract audit pricing: a market reference for 2026". Baret figures: public repositories, npm and live endpoints, checked 2026-10-20.
+</p>
+</section>
+</body></html>

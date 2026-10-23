@@ -1,0 +1,701 @@
+{
+ "rows": [
+  {
+   "m": 1,
+   "label": "Jan 2027",
+   "cat": {
+    "Team": 4600.0,
+    "Infrastructure & data": 1500.0,
+    "Tools & misc": 500,
+    "Legal & company": 15000
+   },
+   "cost": 21600.0,
+   "checks": 0,
+   "builder": 0,
+   "growth": 0,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 0.0,
+   "rev_subs": 0,
+   "rev_ent": 0.0,
+   "rev": 0.0,
+   "net": -21600.0,
+   "cum_cost": 21600.0,
+   "cum_rev": 0.0,
+   "cum_net": -21600.0
+  },
+  {
+   "m": 2,
+   "label": "Feb 2027",
+   "cat": {
+    "Team": 11500.0,
+    "Infrastructure & data": 1500.0,
+    "Tools & misc": 500,
+    "Legal & company": 1000
+   },
+   "cost": 14500.0,
+   "checks": 0,
+   "builder": 0,
+   "growth": 0,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 0.0,
+   "rev_subs": 0,
+   "rev_ent": 0.0,
+   "rev": 0.0,
+   "net": -14500.0,
+   "cum_cost": 36100.0,
+   "cum_rev": 0.0,
+   "cum_net": -36100.0
+  },
+  {
+   "m": 3,
+   "label": "Mar 2027",
+   "cat": {
+    "Team": 14949.999999999998,
+    "Infrastructure & data": 1500.0,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 20950.0,
+   "checks": 0,
+   "builder": 0,
+   "growth": 0,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 0.0,
+   "rev_subs": 0,
+   "rev_ent": 0.0,
+   "rev": 0.0,
+   "net": -20950.0,
+   "cum_cost": 57050.0,
+   "cum_rev": 0.0,
+   "cum_net": -57050.0
+  },
+  {
+   "m": 4,
+   "label": "Apr 2027",
+   "cat": {
+    "Team": 20700.0,
+    "Infrastructure & data": 3000.0,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000,
+    "Security": 45000
+   },
+   "cost": 73200.0,
+   "checks": 0,
+   "builder": 0,
+   "growth": 0,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 0.0,
+   "rev_subs": 0,
+   "rev_ent": 0.0,
+   "rev": 0.0,
+   "net": -73200.0,
+   "cum_cost": 130250.0,
+   "cum_rev": 0.0,
+   "cum_net": -130250.0
+  },
+  {
+   "m": 5,
+   "label": "May 2027",
+   "cat": {
+    "Team": 20700.0,
+    "Infrastructure & data": 3000.0,
+    "Tools & misc": 500,
+    "Legal & company": 11000,
+    "Go-to-market": 3000
+   },
+   "cost": 38200.0,
+   "checks": 0,
+   "builder": 0,
+   "growth": 0,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 0.0,
+   "rev_subs": 0,
+   "rev_ent": 0.0,
+   "rev": 0.0,
+   "net": -38200.0,
+   "cum_cost": 168450.0,
+   "cum_rev": 0.0,
+   "cum_net": -168450.0
+  },
+  {
+   "m": 6,
+   "label": "Jun 2027",
+   "cat": {
+    "Team": 25874.999999999996,
+    "Infrastructure & data": 3000.0,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000,
+    "Security": 35000
+   },
+   "cost": 68375.0,
+   "checks": 0,
+   "builder": 0,
+   "growth": 0,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 0.0,
+   "rev_subs": 0,
+   "rev_ent": 0.0,
+   "rev": 0.0,
+   "net": -68375.0,
+   "cum_cost": 236825.0,
+   "cum_rev": 0.0,
+   "cum_net": -236825.0
+  },
+  {
+   "m": 7,
+   "label": "Jul 2027",
+   "cat": {
+    "Team": 25874.999999999996,
+    "Infrastructure & data": 3080.0,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 13000,
+    "Security": 20000
+   },
+   "cost": 63455.0,
+   "checks": 100000,
+   "builder": 2,
+   "growth": 0,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 500.0,
+   "rev_subs": 198,
+   "rev_ent": 0.0,
+   "rev": 698.0,
+   "net": -62757.0,
+   "cum_cost": 300280.0,
+   "cum_rev": 698.0,
+   "cum_net": -299582.0
+  },
+  {
+   "m": 8,
+   "label": "Aug 2027",
+   "cat": {
+    "Team": 25874.999999999996,
+    "Infrastructure & data": 3104.0,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 33479.0,
+   "checks": 130000.0,
+   "builder": 4,
+   "growth": 0,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 650.0,
+   "rev_subs": 396,
+   "rev_ent": 0.0,
+   "rev": 1046.0,
+   "net": -32433.0,
+   "cum_cost": 333759.0,
+   "cum_rev": 1744.0,
+   "cum_net": -332015.0
+  },
+  {
+   "m": 9,
+   "label": "Sep 2027",
+   "cat": {
+    "Team": 25874.999999999996,
+    "Infrastructure & data": 3135.2,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000,
+    "Security": 15000
+   },
+   "cost": 48510.2,
+   "checks": 169000.0,
+   "builder": 6,
+   "growth": 1,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 845.0,
+   "rev_subs": 1093,
+   "rev_ent": 0.0,
+   "rev": 1938.0,
+   "net": -46572.2,
+   "cum_cost": 382269.2,
+   "cum_rev": 3682.0,
+   "cum_net": -378587.2
+  },
+  {
+   "m": 10,
+   "label": "Oct 2027",
+   "cat": {
+    "Team": 25874.999999999996,
+    "Infrastructure & data": 3175.76,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 33550.759999999995,
+   "checks": 219700.0,
+   "builder": 8,
+   "growth": 2,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 1098.5,
+   "rev_subs": 1790,
+   "rev_ent": 15000.0,
+   "rev": 17888.5,
+   "net": -15662.259999999995,
+   "cum_cost": 415819.96,
+   "cum_rev": 21570.5,
+   "cum_net": -394249.46
+  },
+  {
+   "m": 11,
+   "label": "Nov 2027",
+   "cat": {
+    "Team": 25874.999999999996,
+    "Infrastructure & data": 3228.488,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 33603.488,
+   "checks": 285610.0,
+   "builder": 10,
+   "growth": 3,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 1428.05,
+   "rev_subs": 2487,
+   "rev_ent": 0.0,
+   "rev": 3915.05,
+   "net": -29688.438,
+   "cum_cost": 449423.44800000003,
+   "cum_rev": 25485.55,
+   "cum_net": -423937.89800000004
+  },
+  {
+   "m": 12,
+   "label": "Dec 2027",
+   "cat": {
+    "Team": 25874.999999999996,
+    "Infrastructure & data": 3297.0344,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 33672.0344,
+   "checks": 371293.0,
+   "builder": 12,
+   "growth": 4,
+   "scale": 0,
+   "ent_n": 0,
+   "rev_x402": 1856.4650000000001,
+   "rev_subs": 3184,
+   "rev_ent": 0.0,
+   "rev": 5040.465,
+   "net": -28631.569399999997,
+   "cum_cost": 483095.48240000004,
+   "cum_rev": 30526.015,
+   "cum_net": -452569.4674
+  },
+  {
+   "m": 13,
+   "label": "Jan 2028",
+   "cat": {
+    "Team": 25874.999999999996,
+    "Infrastructure & data": 4886.14472,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 35261.14472,
+   "checks": 482680.9,
+   "builder": 14,
+   "growth": 5,
+   "scale": 0,
+   "ent_n": 1,
+   "rev_x402": 2413.4045,
+   "rev_subs": 3881,
+   "rev_ent": 3333.3333333333335,
+   "rev": 9627.737833333334,
+   "net": -25633.406886666664,
+   "cum_cost": 518356.62712,
+   "cum_rev": 40153.75283333333,
+   "cum_net": -478202.8742866667
+  },
+  {
+   "m": 14,
+   "label": "Feb 2028",
+   "cat": {
+    "Team": 25874.999999999996,
+    "Infrastructure & data": 5001.988136,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 35376.988136,
+   "checks": 627485.17,
+   "builder": 16,
+   "growth": 6,
+   "scale": 1,
+   "ent_n": 1,
+   "rev_x402": 3137.42585,
+   "rev_subs": 6078,
+   "rev_ent": 3333.3333333333335,
+   "rev": 12548.759183333334,
+   "net": -22828.228952666665,
+   "cum_cost": 553733.6152560001,
+   "cum_rev": 52702.51201666667,
+   "cum_net": -501031.10323933343
+  },
+  {
+   "m": 15,
+   "label": "Mar 2028",
+   "cat": {
+    "Team": 22425.0,
+    "Infrastructure & data": 5152.5845768,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 32077.5845768,
+   "checks": 815730.7210000001,
+   "builder": 18,
+   "growth": 7,
+   "scale": 1,
+   "ent_n": 1,
+   "rev_x402": 4078.653605000001,
+   "rev_subs": 6775,
+   "rev_ent": 3333.3333333333335,
+   "rev": 14186.986938333335,
+   "net": -17890.597638466665,
+   "cum_cost": 585811.1998328001,
+   "cum_rev": 66889.498955,
+   "cum_net": -518921.70087780006
+  },
+  {
+   "m": 16,
+   "label": "Apr 2028",
+   "cat": {
+    "Team": 22425.0,
+    "Infrastructure & data": 5348.35994984,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 32273.35994984,
+   "checks": 1060449.9373,
+   "builder": 20,
+   "growth": 8,
+   "scale": 2,
+   "ent_n": 2,
+   "rev_x402": 5302.2496865,
+   "rev_subs": 8972,
+   "rev_ent": 6666.666666666667,
+   "rev": 20940.916353166667,
+   "net": -11332.443596673333,
+   "cum_cost": 618084.5597826401,
+   "cum_rev": 87830.41530816667,
+   "cum_net": -530254.1444744734
+  },
+  {
+   "m": 17,
+   "label": "May 2028",
+   "cat": {
+    "Team": 22425.0,
+    "Infrastructure & data": 5602.867934792001,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 32527.867934792,
+   "checks": 1378584.9184900003,
+   "builder": 22,
+   "growth": 9,
+   "scale": 2,
+   "ent_n": 2,
+   "rev_x402": 6892.924592450002,
+   "rev_subs": 9669,
+   "rev_ent": 6666.666666666667,
+   "rev": 23228.59125911667,
+   "net": -9299.27667567533,
+   "cum_cost": 650612.427717432,
+   "cum_rev": 111059.00656728334,
+   "cum_net": -539553.4211501487
+  },
+  {
+   "m": 18,
+   "label": "Jun 2028",
+   "cat": {
+    "Team": 22425.0,
+    "Infrastructure & data": 5933.7283152296,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 32858.7283152296,
+   "checks": 1792160.3940370004,
+   "builder": 24,
+   "growth": 10,
+   "scale": 3,
+   "ent_n": 2,
+   "rev_x402": 8960.801970185003,
+   "rev_subs": 11866,
+   "rev_ent": 6666.666666666667,
+   "rev": 27493.46863685167,
+   "net": -5365.25967837793,
+   "cum_cost": 683471.1560326617,
+   "cum_rev": 138552.475204135,
+   "cum_net": -544918.6808285266
+  },
+  {
+   "m": 19,
+   "label": "Jul 2028",
+   "cat": {
+    "Team": 22425.0,
+    "Infrastructure & data": 6148.7875625140405,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 33073.787562514044,
+   "checks": 2060984.4531425503,
+   "builder": 26,
+   "growth": 11,
+   "scale": 3,
+   "ent_n": 2,
+   "rev_x402": 10304.922265712752,
+   "rev_subs": 12563,
+   "rev_ent": 6666.666666666667,
+   "rev": 29534.58893237942,
+   "net": -3539.1986301346224,
+   "cum_cost": 716544.9435951757,
+   "cum_rev": 168087.0641365144,
+   "cum_net": -548457.8794586613
+  },
+  {
+   "m": 20,
+   "label": "Aug 2028",
+   "cat": {
+    "Team": 22425.0,
+    "Infrastructure & data": 6396.105696891146,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 33321.10569689114,
+   "checks": 2370132.1211139327,
+   "builder": 28,
+   "growth": 12,
+   "scale": 4,
+   "ent_n": 3,
+   "rev_x402": 11850.660605569663,
+   "rev_subs": 14760,
+   "rev_ent": 10000.0,
+   "rev": 36610.66060556966,
+   "net": 3289.5549086785177,
+   "cum_cost": 749866.0492920668,
+   "cum_rev": 204697.72474208407,
+   "cum_net": -545168.3245499828
+  },
+  {
+   "m": 21,
+   "label": "Sep 2028",
+   "cat": {
+    "Team": 22425.0,
+    "Infrastructure & data": 6680.5215514248175,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 33605.52155142482,
+   "checks": 2725651.939281022,
+   "builder": 30,
+   "growth": 13,
+   "scale": 4,
+   "ent_n": 3,
+   "rev_x402": 13628.259696405112,
+   "rev_subs": 15457,
+   "rev_ent": 10000.0,
+   "rev": 39085.25969640511,
+   "net": 5479.738144980292,
+   "cum_cost": 783471.5708434917,
+   "cum_rev": 243782.9844384892,
+   "cum_net": -539688.5864050025
+  },
+  {
+   "m": 22,
+   "label": "Oct 2028",
+   "cat": {
+    "Team": 22425.0,
+    "Infrastructure & data": 7007.59978413854,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 33932.59978413854,
+   "checks": 3134499.730173175,
+   "builder": 32,
+   "growth": 14,
+   "scale": 5,
+   "ent_n": 3,
+   "rev_x402": 15672.498650865877,
+   "rev_subs": 17654,
+   "rev_ent": 10000.0,
+   "rev": 43326.49865086588,
+   "net": 9393.898866727337,
+   "cum_cost": 817404.1706276302,
+   "cum_rev": 287109.48308935505,
+   "cum_net": -530294.6875382751
+  },
+  {
+   "m": 23,
+   "label": "Nov 2028",
+   "cat": {
+    "Team": 22425.0,
+    "Infrastructure & data": 7383.739751759321,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 34308.73975175932,
+   "checks": 3604674.689699151,
+   "builder": 34,
+   "growth": 15,
+   "scale": 5,
+   "ent_n": 4,
+   "rev_x402": 18023.373448495757,
+   "rev_subs": 18351,
+   "rev_ent": 13333.333333333334,
+   "rev": 49707.70678182909,
+   "net": 15398.967030069769,
+   "cum_cost": 851712.9103793895,
+   "cum_rev": 336817.1898711841,
+   "cum_net": -514895.7205082054
+  },
+  {
+   "m": 24,
+   "label": "Dec 2028",
+   "cat": {
+    "Team": 22425.0,
+    "Infrastructure & data": 7816.300714523219,
+    "Tools & misc": 500,
+    "Legal & company": 1000,
+    "Go-to-market": 3000
+   },
+   "cost": 34741.30071452322,
+   "checks": 4145375.893154023,
+   "builder": 36,
+   "growth": 16,
+   "scale": 6,
+   "ent_n": 4,
+   "rev_x402": 20726.87946577012,
+   "rev_subs": 20548,
+   "rev_ent": 13333.333333333334,
+   "rev": 54608.21279910346,
+   "net": 19866.91208458024,
+   "cum_cost": 886454.2110939127,
+   "cum_rev": 391425.4026702876,
+   "cum_net": -495028.80842362513
+  }
+ ],
+ "cats18": {
+  "Team": 395025.0,
+  "Infrastructure & data": 64446.1560326616,
+  "Tools & misc": 9000,
+  "Legal & company": 42000,
+  "Go-to-market": 58000,
+  "Security": 115000
+ },
+ "burn18": 683471.1560326616,
+ "rev18": 138552.475204135,
+ "need18": 544918.6808285266,
+ "team": [
+  [
+   "Founder / CEO & lead engineer",
+   4000,
+   1,
+   24
+  ],
+  [
+   "Senior protocol & backend engineer",
+   6000,
+   2,
+   24
+  ],
+  [
+   "SDK & integrations engineer",
+   5000,
+   4,
+   24
+  ],
+  [
+   "DevRel / business development",
+   4500,
+   6,
+   24
+  ],
+  [
+   "Security researcher (part-time contractor)",
+   3000,
+   3,
+   14
+  ]
+ ],
+ "overhead": 0.15,
+ "one_off": {
+  "1": [
+   [
+    "Legal & company",
+    "Incorporation, IP assignment, contributor agreements",
+    15000
+   ]
+  ],
+  "4": [
+   [
+    "Security",
+    "Audit 1: EVM vault + policy module",
+    45000
+   ]
+  ],
+  "5": [
+   [
+    "Legal & company",
+    "Terms, privacy policy, token/regulatory opinion",
+    10000
+   ]
+  ],
+  "6": [
+   [
+    "Security",
+    "Audit 2: Soroban MerchantSpendPolicy",
+    35000
+   ]
+  ],
+  "7": [
+   [
+    "Security",
+    "Bug bounty pool",
+    20000
+   ],
+   [
+    "Go-to-market",
+    "Mainnet launch marketing",
+    10000
+   ]
+  ],
+  "9": [
+   [
+    "Security",
+    "Re-audit / new modules",
+    15000
+   ]
+  ]
+ },
+ "price_check": 0.005,
+ "cost_check": 0.0008
+}
